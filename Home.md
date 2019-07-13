@@ -21,4 +21,4 @@ This project is an evolution of ProvDebugR (citation needed). Scientists that co
 
 # Using the Provenance Debugger
 
-Currently, *provdb* is the only interface to this debugger.  Once invoked, a command-line interface is brought up. This interface is similar to that of a conventional command-line debugger. The debugger begins the reconstructed program at the earliest possible expression. The user can then step forward, backward, or query for information. For more in-depth detail, visit the 'Using provdb' page (TODO: link and page needed). 
+Currently, *provdb* is the only interface to this debugger.  Once invoked, a command-line interface is brought up. This interface is similar to that of a conventional command-line debugger. The debugger begins the reconstructed program at the earliest possible expression. The user can then step forward, backward, or query for information. For more in-depth detail, visit the [[Using Provdb|Using Provdb]] page (TODO: link and page needed). 
