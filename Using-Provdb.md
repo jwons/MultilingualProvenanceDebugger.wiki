@@ -1,1 +1,68 @@
-This page is about using provdb. 
+# Starting Off
+
+Once you install the 'provdebug' package, a new command should be available from the terminal, provdb. To start debugging run the following.
+
+```{bash}
+provdb -f prov.json
+```
+The file 'prov.json' can be any file that follows the end-to-end-provenance language level provenance format. You *must* provide a file to the debugger; otherwise, it cannot work. Once the program has started, the debugger begins at the earliest possible point in the provenance. 
+
+From here, a few options are available. First, you can traverse through the reconstructed program using a similar interface to a traditional debugger. Additionally, you can query the debugger core for other information using special commands. 
+
+## Traversal
+### Advancing
+Type `n` or `next` to advance by a single procedure.
+
+```{bash}
+1.1. foo <- 5
+>n
+1.3. bar <- foo * 6
+```
+
+### Reversing
+Type `b` or `back` to reverse by a single procedure.
+
+```{bash}
+1.3. bar <- foo * 6
+>b
+1.1. foo <- 5
+```
+
+### Stepping In
+Type `s` or `step` to step into a block of code.
+
+```{bash}
+1.3. source ("auxScript.R")
+>s
+2.1. xyz <- 50
+```
+
+
+### Stepping Out
+Type `o` or `out` to step out of a block of code (if possible).
+
+```{bash}
+2.1. xyz <- 50
+>o
+1.3. source ("auxScript.R")
+```
+
+## Gathering Info
+
+### Identifying current position
+Type `i` or `info` to identify your current position.
+
+```{bash}
+>i
+1.3. source ("auxScript.R")
+```
+
+### Identifying current variables
+Type `v` or `vars` to identify all the variables that currently exist in the reconstruction.
+
+```{bash}
+>v
+['foo']
+```
+
+
