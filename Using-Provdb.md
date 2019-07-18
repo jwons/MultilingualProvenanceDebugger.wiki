@@ -64,5 +64,11 @@ Type `v` or `vars` to identify all the variables that currently exist in the rec
 >v
 ['foo']
 ```
+### Printing A Variable's Value
+Type 'p' or 'print' and then a variable's name to see its value. Multiple variables can be passed to this command if they are entered with spaces separating them.
 
+### Checking A Variable's Lineage
+Type 'l' or 'lineage' and then a variable's name to see its lineage. Multiple variables can be passed to this command if they are entered with spaces separating them.
 
+### Searching Error Messages on Stack Overflow
+Type 'so' or 'search' to search a script's error message on Stack Overflow. A list of similar titles will be returned to you. To look at one of them, type in the corresponding number to the title, and it will open in your default browser. 
