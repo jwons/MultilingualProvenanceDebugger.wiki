@@ -1,16 +1,16 @@
 # Table of Contents 
-- [Starting Off](#startingoff)
+- [Starting Off](#starting-off)
 - [Traversal](#traversal)
   - [Advancing](#advancing)
   - [Reversing](#reversing)
   - [Stepping In](#stepping-in)
-  - [Stepping Out](#steppingout)
-- [Gathering Info](#gatheringinfo)
-  - [Identifying Current Position](#identifyingcurrentposition)
-  - [Identifying current variables](#identifyingcurrentvariables)
-  - [Printing A Variable's Value](#printingavariable'svalue)
-  - [Checking A Variable's Lineage](#checkingavariable'slineage)
-  - [Searching Error Messages on Stack Overflow](#searchingerrormessagesonstackoverflow)
+  - [Stepping Out](#stepping-out)
+- [Gathering Info](#gathering-info)
+  - [Identifying Current Position](#identifying-current-position)
+  - [Identifying Current Variables](#identifying-current-variables)
+  - [Printing A Variable's Value](#printing-a-variable's-value)
+  - [Checking A Variable's Lineage](#checking-a-variable's-lineage)
+  - [Searching Error Messages on Stack Overflow](#searching-error-messages-on-stack-overflow)
 
 ## Starting Off
 
@@ -71,7 +71,7 @@ Type `i` or `info` to identify your current position.
 1.3. source ("auxScript.R")
 ```
 
-### Identifying current variables
+### Identifying Current Variables
 Type `v` or `vars` to identify all the variables that currently exist in the reconstruction.
 
 ```{bash}
