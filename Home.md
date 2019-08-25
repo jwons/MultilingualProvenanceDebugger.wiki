@@ -1,6 +1,6 @@
 # Debugging with Provenance Wiki
 
-These pages are here to explain what this debugger is, how it works, and why it exists. For specific commands on using the command-line interface *provdb*, visit the [[Using Provdb|Using Provdb]] page. 
+These pages are here to explain what this debugger is, how it works, and why it exists. For specific commands on using the command-line interface *provdb*, visit the [[Using Provdb|Using Provdb]] page. For a brief explanation into the internals of the debugger visit the [[Structure of the Debugger|Structure of the Debugger]] page.
 
 # How is debugging with provenance different?
 
