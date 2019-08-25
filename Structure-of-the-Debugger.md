@@ -1,14 +1,16 @@
 # Structure of the Debugger
-
-This debugger at its simplest has a core set of modules, referred to as the ProvDebug Core. A command-line interface, provdb, is also included in the provdebug package. It is built entirely using the functions available from the ProvDebug Core. However, anyone who uses the provdebug package can write their own interface (command-line or GUI) using the same functions that provdb does. 
-
-# Table of Contents 
+## Table of Contents 
+- [Overview](#overview)
 - [ProvDebug Core](#provdebug-core)
   - [Parse](#parse)
   - [Graph](#graph)
   - [ProvDebug](#provdebug)
   - [ProvBrowser](#provbrowser)
 - [provdb](#provdb)
+
+## Overview
+
+This debugger at its simplest has a core set of modules, referred to as the ProvDebug Core. A command-line interface, provdb, is also included in the provdebug package. It is built entirely using the functions available from the ProvDebug Core. However, anyone who uses the provdebug package can write their own interface (command-line or GUI) using the same functions that provdb does. 
 
 ## ProvDebug Core
 
