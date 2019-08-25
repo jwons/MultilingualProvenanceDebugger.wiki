@@ -12,6 +12,8 @@
 
 This debugger at its simplest has a core set of modules, referred to as the ProvDebug Core. The ProvDebug Core is contained within a package called provdebug. A command-line interface, provdb, is also included which uses this package. It is built entirely using the functions available from the ProvDebug Core. However, anyone who uses the provdebug package can write their own interface (command-line or GUI) using the same functions that provdb does.
 
+![](images/pvdiagram.jpg)
+
 ## ProvDebug Core
 
 ProvDebug Core consists of four modules, Parse, Graph, ProvDebug, and ProvBrowser. Nothing in the ProvDebug Core will take any user input or print to the screen. It is meant to be used by an interface. 
