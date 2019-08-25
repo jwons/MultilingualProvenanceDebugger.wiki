@@ -1,4 +1,18 @@
-# Starting Off
+# Table of Contents 
+- [Starting Off](#startingoff)
+- [Traversal](#traversal)
+  - [Advancing](#advancing)
+  - [Reversing](#reversing)
+  - [Stepping In](#steppingin)
+  - [Stepping Out](#steppingout)
+- [Gathering Info](#gatheringinfo)
+  - [Identifying Current Position](#identifyingcurrentposition)
+  - [Identifying current variables](#identifyingcurrentvariables)
+  - [Printing A Variable's Value](#printingavariable'svalue)
+  - [Checking A Variable's Lineage](#checkingavariable'slineage)
+  - [Searching Error Messages on Stack Overflow](#searchingerrormessagesonstackoverflow)
+
+## Starting Off
 
 Once you install the 'provdebug' package, a new command should be available from the terminal, provdb. To start debugging run the following.
 
