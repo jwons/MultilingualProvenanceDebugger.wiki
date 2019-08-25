@@ -3,7 +3,7 @@
 - [Traversal](#traversal)
   - [Advancing](#advancing)
   - [Reversing](#reversing)
-  - [Stepping In](#stepping in)
+  - [Stepping In](#stepping-in)
   - [Stepping Out](#steppingout)
 - [Gathering Info](#gatheringinfo)
   - [Identifying Current Position](#identifyingcurrentposition)
