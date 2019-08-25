@@ -8,8 +8,8 @@
 - [Gathering Info](#gathering-info)
   - [Identifying Current Position](#identifying-current-position)
   - [Identifying Current Variables](#identifying-current-variables)
-  - [Printing A Variable's Value](#printing-a-variable's-value)
-  - [Checking A Variable's Lineage](#checking-a-variable's-lineage)
+  - [Printing A Variable's Value](#printing-a-variables-value)
+  - [Checking A Variable's Lineage](#checking-a-variables-lineage)
   - [Searching Error Messages on Stack Overflow](#searching-error-messages-on-stack-overflow)
 
 ## Starting Off
